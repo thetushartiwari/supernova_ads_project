@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data outputs
+output/
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+HOOK:
+Yahan ka jitna bhi employers hai sab bahar ka hai.
+BODY:
+Toh unse baat karne ke liye mujhe nahi aata hai, jaise ki unko English aata hai. Mujhe English toh nahi aata hai. Toh vahi problem hai.
+(Interviewer): Agar main aapko bolun ki roz sirf 15 minute ki practice se aap English seekh sakte ho, toh kya aap maanoge?
+(Man): Nahi.
+(Interviewer): Aap yeh try kar ke dekhiye.
+(Man to Phone): For me, English pata nahi.
+(Miss Nova): Koi baat nahi. Let me help you. Aap kya kehna chahte hain, translate karne ke liye?
+(Man to Phone): Can you teach me English?
+(Miss Nova): Bilkul, main aapko English seekhne mein help karungi.
+(Interviewer): Toh aapko yeh app kaisa laga?
+CTA:
+(Man): Haan, yeh app achha laga, kyunki yeh hindi ke zariye English sikhata hai. Toh mujhe toh maaloom nahi tha ki yeh aisa bhi kaam karega.

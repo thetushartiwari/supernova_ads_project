@@ -1,0 +1,6 @@
+python-docx
+pandas
+numpy
+nltk
+scikit-learn
+sentence-transformers
